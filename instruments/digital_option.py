@@ -1,4 +1,4 @@
-class DigitalOption():
+class DigitalOption:
     
     def __init__(self, strike_price, expiry, option_type = 'call', fixed_pay = 100):
         self.strike_price = strike_price

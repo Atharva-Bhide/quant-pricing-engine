@@ -1,4 +1,4 @@
-class EuropeanOption():
+class EuropeanOption:
     
 # =============================================================================
 # European style option    
